@@ -6,6 +6,10 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		3DFF22CE2FE8E4F300FFE789 /* NukeUI in Frameworks */ = {isa = PBXBuildFile; productRef = 3DFF22CD2FE8E4F300FFE789 /* NukeUI */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXContainerItemProxy section */
 		3DFF22A32FE672BB00FFE789 /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
@@ -52,6 +56,7 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				3DFF22CE2FE8E4F300FFE789 /* NukeUI in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -112,6 +117,7 @@
 			);
 			name = Pokemon;
 			packageProductDependencies = (
+				3DFF22CD2FE8E4F300FFE789 /* NukeUI */,
 			);
 			productName = Pokemon;
 			productReference = 3DFF22932FE672B900FFE789 /* Pokemon.app */;
@@ -195,6 +201,9 @@
 			);
 			mainGroup = 3DFF228A2FE672B900FFE789;
 			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				3DFF22CC2FE8E4F300FFE789 /* XCRemoteSwiftPackageReference "Nuke" */,
+			);
 			preferredProjectObjectVersion = 77;
 			productRefGroup = 3DFF22942FE672B900FFE789 /* Products */;
 			projectDirPath = "";
@@ -570,6 +579,25 @@
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		3DFF22CC2FE8E4F300FFE789 /* XCRemoteSwiftPackageReference "Nuke" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/kean/Nuke.git";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 13.0.6;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		3DFF22CD2FE8E4F300FFE789 /* NukeUI */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 3DFF22CC2FE8E4F300FFE789 /* XCRemoteSwiftPackageReference "Nuke" */;
+			productName = NukeUI;
+		};
+/* End XCSwiftPackageProductDependency section */
 	};
 	rootObject = 3DFF228B2FE672B900FFE789 /* Project object */;
 }
